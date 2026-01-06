@@ -13,6 +13,7 @@ import java.util.List;
 @RequestMapping("/api")
 public class CommentController {
 
+	//getData
     private CommentService commentService;
 
     public CommentController(CommentService commentService){
